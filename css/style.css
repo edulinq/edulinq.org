@@ -86,3 +86,8 @@
     min-width: 4em;
     height: 4em;
 }
+
+.card ol,
+.card ul {
+    text-align: left;
+}
